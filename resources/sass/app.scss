@@ -1,0 +1,84 @@
+// Tema Pilihan E: Warm Terracotta & Cream (Kontras Tinggi WCAG 2.1)
+$primary: #c2410c;
+$secondary: #57534e;
+$success: #15803d;
+$warning: #b45309;
+$danger: #b91c1c;
+$info: #0369a1;
+$body-bg: #fdf8f5;
+$body-color: #1c1917;
+
+$border-radius: 0.75rem;
+$border-radius-lg: 1rem;
+$border-radius-sm: 0.5rem;
+
+@import 'bootstrap/scss/bootstrap';
+@import 'bootstrap-icons/font/bootstrap-icons.css';
+
+.bg-terracotta-soft {
+    background-color: #ffedd5 !important;
+    color: #9a3412 !important;
+}
+
+.card-accessible {
+    border: 1px solid #e7e5e4;
+    border-radius: 1rem;
+    background-color: #ffffff;
+}
+
+.modal-content {
+    background-color: #ffffff !important;
+    color: #1c1917 !important;
+    border: 1px solid #d6d3d1 !important;
+    border-radius: 1rem !important;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.2) !important;
+}
+
+#globalTextPopupModal {
+    z-index: 1065 !important;
+}
+
+.char-counter {
+    font-size: 0.78rem;
+    color: #57534e;
+}
+
+.char-counter.near-limit {
+    color: #b45309;
+    font-weight: 600;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Sidebar Responsif (Desktop Kolom Kiri & Mobile Offcanvas) */
+@media (min-width: 992px) {
+    .sidebar-wrapper {
+        width: 270px;
+        min-height: calc(100vh - 58px);
+        flex-shrink: 0;
+    }
+}
+
+.sidebar-nav .nav-link {
+    color: #1c1917;
+    font-weight: 500;
+    border-radius: 0.75rem;
+    padding: 0.65rem 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.sidebar-nav .nav-link:hover {
+    background-color: #ffedd5;
+    color: #9a3412;
+}
+
+.sidebar-nav .nav-link.active {
+    background-color: #c2410c;
+    color: #ffffff;
+    font-weight: 600;
+}
